@@ -1,0 +1,2 @@
+{"name":"hexride-server","scripts":{"start":"node index.js","sim":"node sim.js","bench":"node bench.js"},
+"dependencies":{"cors":"^2.8.5","express":"^4.21.0","h3-js":"^4.1.0","mongoose":"^8.6.0","redis":"^4.7.0"}}
